@@ -238,7 +238,7 @@ III 이후 시리즈는 이 요소들을 없애고 다시 만들고 합치고 �
 - [스루가야 — 『三國志III』 게임 음악 CD](https://www.suruga-ya.jp/product/detail/340002326)
 - [스루가야 — 光栄オリジナルBGM集 Vol.7](https://www.suruga-ya.jp/product/detail/340002322)
 - [GAME Watch — 2001년 코에이 정번 시리즈 『三國志III』](https://game.watch.impress.co.jp/docs/20010525/koei.htm)
-- [코에이테크모 — 닌텐도 3DS 『三國志2』](https://gw.gamecity.ne.jp/game/1503.html)
+- [코에이테크모 — 닌텐도 3DS 『三國志2』](https://www.gamecity.ne.jp/sangokushi/s3ds2/)
 - [코에이테크모 — 스마트폰 『三國志III』](https://www.gamecity.ne.jp/game/1560.html)
 - [지쿠마쇼보 — 정사 『三国志』 일본 최초 완역](https://chikumashobo.co.jp/product/9784480203540/)
 - [일본 유니 저작권센터 — 1995년 『三國志III』 사건 판결](https://jucc.sakura.ne.jp/precedent/precedent-1995-07-14.html)

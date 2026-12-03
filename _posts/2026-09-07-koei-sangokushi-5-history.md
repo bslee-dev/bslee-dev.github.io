@@ -180,7 +180,7 @@ I의 혁신은 사람, II는 관계와 계략, III는 조직과 공간, IV는 �
 - [파미통 — 3DS 『三國志』 초보자용 시스템 해설](https://www.famitsu.com/news/201308/09038129.html)
 - [4Gamer — 『三國志DS 3』 리뷰와 V 기반 리메이크](https://www.4gamer.net/games/099/G009984/20100305027/)
 - [코에이테크모 — iOS·Android 『三國志V』](https://www.gamecity.ne.jp/sangokushi5/)
-- [VGMdb — 『三國志V』 사운드트랙](https://vgmdb.net/album/3051)
+- [코에이 — 『삼국지 V』 사운드웨어 음반과 수록곡](https://www.gamecity.ne.jp/products/products/media/cd/syokai/sw/sangokusi/san5.htm)
 - [MusicBrainz — 『三國志V』 CD 발매·수록곡 기록](https://musicbrainz.org/release/48c103b0-52c3-4e5d-84ce-8af31ad566d5)
 - [GAMECITY — 『三國志』 30주년 아트 컬렉션](https://shop.gamecity.ne.jp/var/limited/2016/artcollection/index2.html)
 - [일본어 위키백과 — 『三國志V』 판본·시스템 개요](https://ja.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97V)

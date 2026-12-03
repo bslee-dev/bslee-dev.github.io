@@ -1,6 +1,6 @@
 ---
 title: "한국에서 만나는 핀란드 게임, Finnish Games Week 2026"
-description: "10월 12~18일 Steam 행사와 19~23일 헬싱키 행사를 잇는 Finnish Games Week 2026. 참여 게임 다섯 편의 특징, 데모와 언어·VR 조건, 한국에서 온라인 강연을 보는 방법까지 정리했다."
+description: "10월 12~18일 Steam 기획전과 19~23일 헬싱키 행사로 진행된 Finnish Games Week 2026. 참여 게임 다섯 편과 당시 온라인 강연, 행사 뒤 공개된 결산을 정리했다."
 category: 게임뉴스
 tags: [핀란드, 인디게임]
 date: 2026-10-15 11:35:00 +0900
@@ -10,9 +10,9 @@ date: 2026-10-15 11:35:00 +0900
 
 핀란드에서 만든 게임은 어떤 모습일까. 지난해 8월 탐페레와 투르쿠, 헬싱키를 여행했고, 핀란드를 좋아하다 보니 이런 행사도 눈에 들어온다. 마침 `Finnish Games Week 2026`이 열리고 있어 한국에서도 살펴볼 방법을 찾아봤다. 이 글은 2026년 10월 15일 기준 공식 안내와 Steam 상점·개발사 공지를 바탕으로, 참여 게임과 온라인 강연을 함께 정리한 소개다.
 
-## 이번 주는 Steam, 다음 주는 헬싱키
+## 10월 12~18일 Steam 기획전, 19~23일 헬싱키 행사
 
-먼저 날짜를 구분할 필요가 있다. **Steam 행사는 10월 12~18일**, 헬싱키의 업계 행사 묶음은 10월 19~23일이다. 오늘 기준으로 온라인 행사는 진행 중이고 현지 행사는 다음 주에 시작한다. 하나의 전시장에 모든 프로그램을 모은 행사라기보다, 게임을 찾는 플레이어와 게임을 만드는 사람들의 만남을 두 주에 걸쳐 잇는 구성으로 이해하면 좋을 것 같다.
+먼저 날짜를 구분할 필요가 있다. **Steam 행사는 10월 12~18일**, 헬싱키의 업계 행사 묶음은 10월 19~23일이다. 이 글을 쓴 10월 15일은 온라인 기획전 기간이었다. 헬싱키 행사 뒤인 10월 23일, 주최 매체가 공개한 Pocket Gamer Connects Nordics 결산은 AI와 이용자 유지, 이용자에게 직접 판매하는 방식이 현장 논의에 여러 차례 등장했다고 전한다. 하나의 전시장에 모든 프로그램을 모은 행사라기보다, 게임을 찾는 플레이어와 게임을 만드는 사람들의 만남을 두 주에 걸쳐 잇는 구성으로 이해하면 좋을 것 같다.
 
 운영은 W Love Games가 주도하고 IGDA Finland, Steel Media, Finnish Game Developers’ Association이 협력한다. [공식 Steam 안내](https://www.finnishgamesweek.com/steam)는 올해 370종 이상을 소개한다고 설명하며 출시작과 출시 예정작을 함께 다룬다. IGDA Finland의 [참가작 모집 안내](https://www.igda.fi/blog/2026/finnish-games-week-steam-event-is-happening-again)에서도 핀란드 게임 회사의 작품을 대상으로 하고, 출시작의 할인은 필수가 아니라고 밝혔다.
 
@@ -54,7 +54,7 @@ Korpi Games의 [VR 사냥 시뮬레이션](https://store.steampowered.com/app/15
 
 22~23일 [W Love Games](https://www.wlovegames.org/2026)는 헬싱키 중앙도서관 Oodi와 온라인에서 접근성, 교육, 리더십과 개발 실무를 다룬다. Steam의 작품 소개와 나란히 놓으면 게임 화면 뒤에 어떤 팀과 작업 방식이 있는지 돌아볼 수 있겠다는 생각이 든다. 플레이어에게는 게임을 고르는 주간이고, 개발자에게는 서로의 경험을 나누는 주간인 셈이다.
 
-## 한국에서도 강연을 볼 수 있을까
+## 한국에서 실시간으로 볼 수 있었던 10월 강연
 
 Leadership Day는 [IGDA Finland 행사 안내](https://www.igda.fi/new-events/2026/finnish-games-week)에 현장·온라인 모두 무료라고 명시돼 있다. [공식 강연 페이지](https://www.igda.fi/leadership-day)에서 프로그램을 살펴보고 [등록 페이지](https://luma.com/v4bydq8g)에서 `Live-Stream Ticket`을 선택하면 된다. W Love Games도 무료지만 시청 링크와 자료를 받으려면 [2026년 참가 등록](https://wlovegames2026.eventbrite.com/)이 필요하다. 관심 있는 주제를 고르고 해당 행사에 신청하면 된다.
 
@@ -73,6 +73,8 @@ W Love Games의 메인 무대는 [Twitch](https://www.twitch.tv/w_love_games), �
 
 ## 참고 자료
 
+- [PocketGamer.biz — 헬싱키 현지 행사를 마친 뒤 남긴 네 가지 관찰](https://www.pocketgamer.biz/four-key-takeaways-from-pocket-gamer-connects-nordics-2026/)
+
 - [Finnish Games Week 2026 — 전체 일정](https://www.finnishgamesweek.com/)
 - [Finnish Games Week — Steam 행사 안내](https://www.finnishgamesweek.com/steam)
 - [IGDA Finland — Steam 행사 참가 기준](https://www.igda.fi/blog/2026/finnish-games-week-steam-event-is-happening-again)
@@ -88,4 +90,6 @@ W Love Games의 메인 무대는 [Twitch](https://www.twitch.tv/w_love_games), �
 - [W Love Games 2026 — 안내](https://www.wlovegames.org/2026), [참가 등록](https://wlovegames2026.eventbrite.com/)
 - [W Love Games — 공식 프로그램](https://www.wlovegames.org/program-2026), [Twitch](https://www.twitch.tv/w_love_games), [YouTube](https://www.youtube.com/channel/UCsfJw9oWsbmXtREvdExENhw)
 
-**작성 기준: 2026-10-15 KST. 같은 날 참여 게임과 온라인 강연 안내를 보강했다. 행사 일정과 게임별 제공 내용은 이후 바뀔 수 있다.**
+**작성 기준: 2026-10-15 KST · 행사 당시 참여 게임과 강연 일정**
+
+갱신 2026-12-03 · 종료된 행사 기간과 현지 결산 보강

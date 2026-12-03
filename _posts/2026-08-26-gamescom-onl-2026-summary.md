@@ -39,7 +39,7 @@ ONL과 프리쇼에서 날짜 또는 구체적인 출시 시기가 공개된 주
 | Road Kings | 2027-03-11 | 트럭 시뮬레이션 |
 | Exodus | 2027-04-07 | 출시일 최초 확정 |
 | Pony Island 2: Panda Circus | 2027-04-27 | 신규 게임플레이 |
-| Final Fantasy VII Revelation | 2027년 봄 | PS5 / Xbox Series X\|S / Switch 2 / PC 동시 출시 |
+| Final Fantasy VII Revelation | 2027년 봄 발표 → 4월 8일 확정 | PS5 / Xbox Series X\|S / Switch 2 / PC 동시 출시 |
 | Turok: Origins | 2027년 봄 | 협동 TPS |
 | Rainbow Six Tactics | 2027 | 턴제 전략 신작 |
 | Mega Man: Dual Override | 2027 | 신규 게임플레이 |
@@ -161,9 +161,9 @@ Square Enix는 Final Fantasy VII Remake 3부작의 마지막 작품 `Final Fanta
 - Vincent Valentine
 - Cid Highwind
 
-Square Enix는 이미 2026년 6월 작품을 발표하면서 2027년 봄 출시와 PS5, Nintendo Switch 2, Xbox Series X|S, PC 동시 출시를 확정했다. ONL에서는 이 최종편의 중후반부 콘텐츠를 더 구체적으로 보여준 셈이다.
+Square Enix는 이미 2026년 6월 작품을 발표하면서 2027년 봄 출시와 PS5, Nintendo Switch 2, Xbox Series X|S, PC 동시 출시를 확정했다. ONL에서는 이 최종편의 중후반부 콘텐츠를 더 구체적으로 보여줬다. 이후 9월 3일 스테이트 오브 플레이에서 2027년 4월 8일 전 기종 동시 발매를 발표했다.
 
-- 출시: 2027년 봄
+- 발매 예정일: 2027년 4월 8일(8월 행사 당시에는 ‘봄’으로 발표)
 - 플랫폼: PS5 / Nintendo Switch 2 / Xbox Series X|S / PC
 - [The Planet's Crisis 트레일러](https://www.youtube.com/watch?v=87TNASkXOWQ)
 
@@ -413,9 +413,12 @@ ONL은 gamescom 2026 전체 일정의 시작에 불과하다. 8월 26일부터 3
 - [HoYoverse — Nodusfall 공식 사이트](https://nodusfall.hoyoverse.com/)
 - [ANANTA 한국 공식 사이트](https://www.anantagame.com/kr/)
 - [Square Enix — FINAL FANTASY VII REVELATION](https://www.square-enix-games.com/en_US/games/final-fantasy-vii-revelation)
-- [FINAL FANTASY Portal — REVELATION 2027년 봄 출시 발표](https://eu.finalfantasy.com/news/1012)
+- [스퀘어에닉스 — 6월 최초 발표와 2027년 봄 일정](https://press.na.square-enix.com/FINAL-FANTASY-VII-REVELATION-ANNOUNCED-EXPERIENCE-THE-JOURNEYS-END-IN-)
+- [스퀘어에닉스 — 9월 발표, 2027년 4월 8일 발매일 확정](https://press.na.square-enix.com/en-US/FINAL-FANTASY-VII-REVELATION-RELEASES-APRIL-8-2027-ON-PHYSICAL-AND-DIG)
 - [CD PROJEKT RED — The Witcher 3 Remastered / Songs of the Past 공식 발표](https://press.cdprojektred.com/en/news/1839/the-witcher-3-wild-hunt-remastered-announced-songs-of-the-past-gets-first-look)
 - [KRAFTON — gamescom 2026 ONL 신작 5종 공식 발표](https://press.krafton.com/en-US/KRAFTON-SHOWCASES-FIVE-NEW-TITLES-AT-GAMESCOM-2026-OPENING-NIGHT-LIVE)
 - [게임메카 — 게임스컴 2026 크래프톤 신작 5종 정리](https://www.gamemeca.com/en/view.php?gid=1779615)
 
 **작성 기준: 2026-08-26 KST**
+
+갱신 2026-12-03 · FF VII 리메이크 완결편의 후속 발표와 출처 반영

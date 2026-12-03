@@ -185,7 +185,7 @@ I의 장수는 능력과 충성도를 가졌고, IV의 장수는 잘하는 일�
 - [GAMECITY — 『三國志VI with 파워업키트』 다운로드판 소개](https://www.gamecity.ne.jp/shop/dl/soft/san_6/)
 - [Steam — 『三國志VI with 파워업키트』](https://store.steampowered.com/app/628020/Romance_of_the_Three_Kingdoms_VI_with_Power_Up_Kit/?l=japanese)
 - [Japan Search — 『三國志』 30주년 역대 사운드트랙 CD](https://jpsearch.go.jp/en/item/bibnl-22660303)
-- [VGMdb — 『三國志VI』 수록 음악·작곡가 기록](https://vgmdb.net/release/3209)
+- [일본 국립국회도서관 — 30주년 음반 DISC 6의 곡명과 작곡가](https://ndlsearch.ndl.go.jp/books/R100000002-I026859130)
 - [일본어 위키백과 — 『三國志VI』 판본·시나리오·시스템 개요](https://ja.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97VI)
 - [게임카탈로그@Wiki — 『三國志VI』 시스템·평가 정리](https://w.atwiki.jp/gcmatome/pages/5539.html)
 

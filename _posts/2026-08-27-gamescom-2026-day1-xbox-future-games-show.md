@@ -61,7 +61,7 @@ ONL 이후 밤사이에 다시 확인되거나 새로 공개된 주요 일정만
 | Trees Hate You | 2026-11-16 | PC / 콘솔 |
 | Dumpster Gang | 2026년 12월 | PC, Xbox Game Pass |
 | DNA NEMESIS | 2026년 12월 | PC |
-| Tomb Raider: Legacy of Atlantis | 2027-02-12 | Xbox Series X|S 등 |
+| Tomb Raider: Legacy of Atlantis | 2027-02-12 | Xbox Series X\|S 등 |
 | Fable | 2027-02-23 | Premium Edition은 2월 18일 Early Access |
 | Wolcen 2 | 2027 | Early Access |
 | Dungeons & Dragons: Long Rest Tavern | 2027년 초 | PC |

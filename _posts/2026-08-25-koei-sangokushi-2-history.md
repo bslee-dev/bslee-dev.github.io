@@ -193,6 +193,6 @@ date: 2026-08-25 14:50:00 +0900
 - [MSX FAN 1990년 6월호 - 三國志II 시나리오/군주 데이터 특집](https://download.file-hunter.com/Magazines/JP/MSX%20Fan/MSXFAN199006.pdf)
 - [RCGSコレクション - 三國志2 DISK版](https://collection.rcgs.jp/page/PACKAGE0007496)
 - [8BITS - 三国志II PC-8801판 기록](https://www.8-bits.info/gamelist/PC88/info/info_ueMqqW2q5eIZZ00D.php)
-- [Tower Records Music Database - 光栄オリジナルBGM集 Vol.3](https://mdb.tower.jp/release/13229978/)
+- [코에이 GAMECITY — 오리지널 BGM집 Vol.3의 PC-8801 음원과 수록곡](https://www.gamecity.ne.jp/media/cd/bgm/bgm03.htm)
 
 **작성 기준: 2026-08-25 KST**

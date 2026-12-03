@@ -200,7 +200,7 @@ TV 애니메이션 `아이돌마스터 밀리언 라이브!`는 2023년 8월부�
 
 ## 참고 자료 — 일본 공식·1차 자료 중심
 
-- [バンダイナムコゲームス — 2013年2月27日「アイドルマスター ミリオンライブ！」配信開始](https://www.bandainamcoent.co.jp/corporate/sp/press/index.php?fy=58)
+- [バンダイナムコゲームス — 2013年2月27日「アイドルマスター ミリオンライブ！」配信開始](https://www.bandainamco.co.jp/files/No.58-037E3808CE3839FE383AAE382AAE383B3E383A9E382A.pdf)
 - [GAME Watch — GREE「アイドルマスター ミリオンライブ！」サービス開始](https://game.watch.impress.co.jp/docs/news/589592.html)
 - [電撃オンライン — 全登場アイドルの声優＆属性一覧（2013年2月26日）](https://dengekionline.com/elem/000/000/605/605010/)
 - [Lantis — LIVE THE@TER PERFORMANCE 01 `Thank You!`](https://www.lantis.jp/imas/release_LACM-14080.html)

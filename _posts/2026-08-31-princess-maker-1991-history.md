@@ -89,7 +89,7 @@ PC-9801 원작에는 30개의 결말이 마련됐다. 여왕이나 공주처럼 
 - [TinMachine — 『프린세스 메이커』 시리즈 소개](https://tinmachine.co.jp/princess/a_pri_whats_prime.html)
 - [4Gamer — 1991년 PC-9801판과 육성 시뮬레이션의 형식](https://www.4gamer.net/news/history/2006.06/20060615171838detail.html)
 - [전뇌보행공간 — PC-9801판 『프린세스 메이커』 회고](https://gyusyabu.ddo.jp/MP3/1991/PM1.html)
-- [일본어 위키백과 — 『プリンセスメーカー』 게임 시스템과 판본](https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BB%E3%83%BC%E3%82%AB%E3%83%BC)
+- [일본어 위키백과 — 『プリンセスメーカー』 게임 시스템과 판본](https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BB%E3%82%B9%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC)
 - [arXiv — Visualizing the Genealogy of the Raising Up Game Genre](https://arxiv.org/abs/2401.08682)
 
 **작성 기준: 2026-08-31 KST**
