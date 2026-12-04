@@ -129,7 +129,6 @@ date: 2026-09-21 10:00:00 +0900
 
 - [엔터그램 — 선행 상품 퍼스트 윈도우의 구성과 발매일](https://www.entergram.co.jp/senti-re-fw/)
 - [파미통 — 11월 26일 본편 발매일 발표](https://www.famitsu.com/article/202611/95169)
-
 - [Kultur 출전 축소 보도](https://kultur.jp/chinese-gamecompany-scale-back-tgs2026/)
 - [4Gamer Flydigi 부스 취재](https://www.4gamer.net/games/999/G999902/20260920003/)
 - [4Gamer 김용하·미츠키요 인터뷰](https://www.4gamer.net/games/851/G085169/20260920014/)
