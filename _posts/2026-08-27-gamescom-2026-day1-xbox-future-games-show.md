@@ -76,8 +76,6 @@ Xbox Day 1에서 가장 의미가 큰 플랫폼 발표는 Disc-to-Digital이었�
 
 핵심은 디스크 드라이브 없이 실행한다는 한 문장보다, **기존 물리 라이브러리를 Xbox의 디지털 생태계와 연결하는 보존 정책**에 가깝다는 점이다. Microsoft가 실물 소프트웨어 보존 문제에 플랫폼 차원에서 답을 내놓기 시작했다는 점에서, 이번 gamescom 발표 중 장기적으로 가장 중요한 변화 중 하나라고 생각한다.
 
-- [Xbox Wire — Your Discs. Now Also Digital.](https://news.xbox.com/en-us/2026/08/26/your-discs-now-also-digital/)
-
 ## Fable — 처음으로 직접 플레이한 전투가 공개됐다
 
 Playground Games의 Fable은 이번 gamescom에서 처음으로 press와 creator가 직접 플레이하는 데모를 제공했다. 시연 퀘스트는 `Mud and Death`다. 주인공 Hero가 Heroes' Guild의 리더 Humphry와 함께 한때 침수됐던 광산으로 들어가 유령과 해골을 상대한다. 이번 데모에서 가장 명확해진 것은 전투 구조다. 과거 Fable의 Strength / Skill / Will 개념을 계승하면서도 근접 공격, 원거리 무기, 마법을 상황에 따라 자연스럽게 전환한다.
@@ -100,15 +98,12 @@ Playground Games의 Fable은 이번 gamescom에서 처음으로 press와 creator
 
 Fable은 2027년 2월 23일 Xbox Series X|S, Xbox on PC, Cloud로 출시된다. Game Pass에 포함되고 Xbox Play Anywhere를 지원하며, Premium Edition은 2월 18일부터 Early Access가 시작된다.
 
-- [Xbox Wire — Fable: Find Out How Combat Works After Our First Hands-on](https://news.xbox.com/en-us/2026/08/26/fable-combat-first-demo-explained/)
-
 ## Tomb Raider: Legacy of Atlantis — 원작 1편을 현대적으로 재구성
 
 Tomb Raider: Legacy of Atlantis도 Xbox 방송에서 긴 게임플레이를 공개했다. 이 작품은 1996년 첫 Tomb Raider를 그대로 복각하는 단순 리마스터가 아니라, Crystal Dynamics와 Flying Wild Hog가 현대적인 이동·전투·레벨 디자인으로 다시 만드는 재해석 작품이다. 배경은 원작과 마찬가지로 페루, 그리스, 이집트와 지중해의 섬을 오가며 `Scion`의 조각을 추적한다. Unreal Engine 5를 사용하고, Lara의 상징인 쌍권총 역시 현대 전투 시스템에 맞춰 돌아온다. 출시일은 2027년 2월 12일이다.
 
 - 개발: Crystal Dynamics / Flying Wild Hog
 - 퍼블리셔: Amazon Game Studios
-- [Xbox Wire — Tomb Raider: Legacy of Atlantis](https://news.xbox.com/en-us/2026/06/11/tomb-raider-legacy-of-atlantis-reimagining-interview/)
 
 ## Xbox Day 1의 나머지 주요 발표
 
@@ -123,9 +118,6 @@ Xbox 방송은 신작 발표뿐 아니라 이미 ONL에서 공개된 작품의 �
 | Forza Horizon 6 | `Drift Attack`을 포함한 추가 기능 소개 |
 | Gravhounds | 협동 액션과 빌드 시스템 추가 시연 |
 | Xbox Series X25 | Xbox 25주년 한정 콘솔·컨트롤러의 예약 판매 정보 공개 |
-
-- [Xbox Wire — Xbox @ gamescom 2026](https://news.xbox.com/en-us/2026/07/28/xbox-gamescom-2026/)
-- [Xbox Wire — Xbox 25th Anniversary Collection](https://news.xbox.com/en-us/2026/08/26/pre-orders-begin-today-xbox-25th-anniversary-collection/)
 
 ## Future Games Show — ONL 다음날에도 신작이 쏟아졌다
 
@@ -161,7 +153,6 @@ ONL에서 KRAFTON과 Neon Giant가 NO LAW의 신규 영상을 공개했지만, F
 - 퍼블리셔: KRAFTON
 - 출시: 2027
 - 플랫폼: PC / 콘솔
-- [GamesRadar — NO LAW NPC 시스템 인터뷰](https://www.gamesradar.com/games/third-person-shooter/every-npc-in-cyberpunk-2077-style-shooter-no-law-can-be-killed-though-devs-say-maybe-you-shouldnt-death-is-always-permanent/)
 
 ## Future Games Show 본편 전체 발표 압축 정리
 
@@ -218,8 +209,6 @@ ONL에서 KRAFTON과 Neon Giant가 NO LAW의 신규 영상을 공개했지만, F
 | Ritual Tides | 영국 외딴 섬 배경 Lovecraftian 호러, 2026년 후반 |
 | Escape from Playtime | Poppy Playtime 세계관 협동 생존 호러 월드 프리미어 |
 
-- [GamesRadar — Everything announced at the Future Games Show at gamescom 2026](https://www.gamesradar.com/games/events-conferences/everything-announced-at-the-future-games-show-at-gamescom-2026/)
-
 ## FGS Live From gamescom — 본편 직후 추가 발표
 
 Future Games Show가 끝난 직후에는 별도의 FGS Live From gamescom이 이어졌다. Nathan Byrne과 Jules Gill이 gamescom 현장에서 진행했고, 추가 월드 프리미어와 개발자 인터뷰가 나왔다.
@@ -261,8 +250,6 @@ Cloudpunk 개발사 ION LANDS의 Nivalis Nights는 9월 29일 PC 출시를 확�
 | Shoe It All! | 신발을 날리는 물리 게임, 9월 3일 |
 | Wanderburg | 이동식 성을 키우는 중세 로그라이크, 9월 8일 Steam Early Access |
 | BLACK WALLS | 고립된 우주비행사의 liminal 심리 호러, 2027 PC |
-
-- [GamesRadar — Everything announced at FGS Live From Gamescom 2026](https://www.gamesradar.com/games/events-conferences/everything-announced-at-fgs-live-from-gamescom-2026/)
 
 ## ONL과 비교하면 무엇이 달랐나
 

@@ -13,7 +13,6 @@ date: 2026-08-26 14:51:00 +0900
 - ONL 2026: 2026년 8월 25일 20:00 CEST / 8월 26일 03:00 KST
 - 진행: Geoff Keighley
 - 장소: 독일 쾰른 Koelnmesse
-- [ONL 2026 공식 전체 방송](https://www.youtube.com/watch?v=Zzvzt3IjNik)
 
 ## 먼저 보는 주요 출시 일정
 
@@ -53,8 +52,6 @@ ONL 본편의 첫 번째 큰 월드 프리미어 중 하나는 HoYoverse의 `Nod
 - 개발·퍼블리싱: HoYoverse
 - 장르: 협동 판타지 액션
 - 출시: 미정
-- [월드 프리미어 트레일러](https://www.youtube.com/watch?v=I59kIiEDOMM)
-- [Nodusfall 공식 사이트](https://nodusfall.hoyoverse.com/)
 
 ## Rainbow Six Tactics — Siege의 Operator를 턴제로
 
@@ -64,7 +61,6 @@ Ubisoft는 Rainbow Six IP의 스핀오프 `Tom Clancy's Rainbow Six Tactics`를 
 - 장르: 싱글 플레이 턴제 전략
 - 출시: 2027
 - 플랫폼: PS5 / Xbox Series X|S / PC
-- [공개 트레일러](https://www.youtube.com/watch?v=HoDIxvqQfxQ)
 
 ## Gears of War: E-Day — 10월 6일 출시
 
@@ -73,7 +69,6 @@ Ubisoft는 Rainbow Six IP의 스핀오프 `Tom Clancy's Rainbow Six Tactics`를 
 - 개발: The Coalition
 - 출시: 2026-10-06
 - 플랫폼: Xbox Series X|S / PC
-- [공식 스토리 트레일러](https://www.youtube.com/watch?v=9csWVZCa7sY)
 
 ## ANANTA — 2027년 1월 15일 글로벌 출시
 
@@ -84,8 +79,6 @@ NetEase Games와 Naked Rain의 도시형 오픈월드 RPG `ANANTA`는 이번 ONL
 - 장르: 도시형 오픈월드 RPG
 - 출시: 2027-01-15
 - 플랫폼: PS5 / PC / iOS / Android
-- [출시일 트레일러](https://www.youtube.com/watch?v=MM60juTPkSM)
-- [ANANTA 한국 공식 사이트](https://www.anantagame.com/kr/)
 
 ## PUBG: DED.NET — PUBG 세계관의 1996년 로그라이트 PvP FPS
 
@@ -94,14 +87,12 @@ KRAFTON은 `PUBG: DED.NET`을 처음 공개했다. PUBG STUDIOS가 개발하는 
 - 개발: PUBG STUDIOS
 - 장르: PvP FPS / 로그라이트
 - 출시: 미정
-- [발표 트레일러](https://www.youtube.com/watch?v=7zh1OhGVsyo)
 
 ## Silent Hill: Townfall — 9월 24일 출시
 
 `Silent Hill: Townfall`은 캐스트 공개 트레일러를 선보였다. 이번 영상에서는 Jovan Adepo, Terry O'Quinn, Kezia Burrows 등 주요 배우진을 공개했다. 작품은 1인칭 시점으로 진행되는 Silent Hill 프로젝트이며, 기존 시리즈와 다른 지역과 인물들을 중심으로 심리 호러를 전개한다.
 
 - 출시: 2026-09-24
-- [캐스트 공개 트레일러](https://www.youtube.com/watch?v=_7sndWVG-hg)
 
 ## Mega Man: Dual Override — Twinkle Girl과 Proto Man
 
@@ -117,7 +108,6 @@ Archetype Entertainment의 SF RPG `Exodus`는 새로운 동료 캐릭터와 함�
 - 퍼블리셔: Wizards of the Coast
 - 출시: 2027-04-07
 - 플랫폼: PS5 / Xbox Series X|S / PC
-- [출시일 트레일러](https://www.youtube.com/watch?v=YC35xzlYrDc)
 
 ## Metro 2039 — 2027년 2월
 
@@ -125,7 +115,6 @@ Archetype Entertainment의 SF RPG `Exodus`는 새로운 동료 캐릭터와 함�
 
 - 개발: 4A Games
 - 출시: 2027년 2월
-- [ONL 트레일러](https://www.youtube.com/watch?v=fijVZlJ9rNc)
 
 ## CONTROL Resonant — 9월 24일
 
@@ -157,7 +146,6 @@ Square Enix는 이미 2026년 6월 작품을 발표하면서 2027년 봄 출시�
 
 - 발매 예정일: 2027년 4월 8일(8월 행사 당시에는 ‘봄’으로 발표)
 - 플랫폼: PS5 / Nintendo Switch 2 / Xbox Series X|S / PC
-- [The Planet's Crisis 트레일러](https://www.youtube.com/watch?v=87TNASkXOWQ)
 
 ## The Witcher 3: Wild Hunt — Remastered
 
@@ -180,7 +168,6 @@ PC, PS5, Xbox Series X|S의 조건을 충족하는 기존 보유자는 무료 �
 - 출시: 2026-09-29
 - PC / PS5 / Xbox Series X|S / Nintendo Switch 2
 - Battle.net 신규 지원
-- [공식 발표 트레일러](https://www.youtube.com/watch?v=IGk17XQ7IrQ)
 
 ## The Witcher 3: Wild Hunt — Songs of the Past
 
@@ -196,7 +183,6 @@ The Witcher 3의 새로운 유료 확장팩 `Songs of the Past`도 공개됐다.
 - 출시: 2027
 - 유료 확장팩
 - 플랫폼: PC / PS5 / Xbox Series X|S / Nintendo Switch 2
-- [공식 티저 트레일러](https://www.youtube.com/watch?v=SB3siHVCHpY)
 
 ## KRAFTON은 5개 타이틀을 공개
 
@@ -396,6 +382,17 @@ ONL은 gamescom 2026 전체 일정의 시작에 불과하다. 8월 26일부터 3
 
 ## 참고 자료
 
+- [Nodusfall — 월드 프리미어 트레일러](https://www.youtube.com/watch?v=I59kIiEDOMM)
+- [Rainbow Six Tactics — 공개 트레일러](https://www.youtube.com/watch?v=HoDIxvqQfxQ)
+- [Gears of War: E-Day — 공식 스토리 트레일러](https://www.youtube.com/watch?v=9csWVZCa7sY)
+- [ANANTA — 출시일 트레일러](https://www.youtube.com/watch?v=MM60juTPkSM)
+- [PUBG: DED.NET — 발표 트레일러](https://www.youtube.com/watch?v=7zh1OhGVsyo)
+- [Silent Hill: Townfall — 캐스트 공개 트레일러](https://www.youtube.com/watch?v=_7sndWVG-hg)
+- [Exodus — 출시일 트레일러](https://www.youtube.com/watch?v=YC35xzlYrDc)
+- [Metro 2039 — ONL 트레일러](https://www.youtube.com/watch?v=fijVZlJ9rNc)
+- [Final Fantasy VII Revelation — The Planet's Crisis 트레일러](https://www.youtube.com/watch?v=87TNASkXOWQ)
+- [The Witcher 3: Wild Hunt Remastered — 공식 발표 트레일러](https://www.youtube.com/watch?v=IGk17XQ7IrQ)
+- [The Witcher 3: Wild Hunt — Songs of the Past 공식 티저 트레일러](https://www.youtube.com/watch?v=SB3siHVCHpY)
 - [gamescom — Opening Night Live](https://www.gamescom.global/en/program/onl)
 - [gamescom Opening Night Live 2026 공식 전체 방송](https://www.youtube.com/watch?v=Zzvzt3IjNik)
 - [Game Informer — Every Notable Announcement At Gamescom Opening Night Live 2026](https://gameinformer.com/gamescom-2026/2026/08/25/everything-announced-at-gamescom-opening-night-live-2026)
