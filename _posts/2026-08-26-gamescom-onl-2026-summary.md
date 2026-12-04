@@ -9,8 +9,8 @@ date: 2026-08-26 14:51:00 +0900
 
 이 글은 **2026년 8월 26일 오후 기준**으로 ONL 공식 방송, 각 개발사·퍼블리셔의 공식 발표와 주요 매체의 방송 기록을 대조해 정리한 것이다. 감상보다는 실제 공개된 정보와 출시 일정 위주로 기록한다.
 
-- gamescom 2026 본 행사: **2026년 8월 26일 ~ 30일**
-- ONL 2026: **2026년 8월 25일 20:00 CEST / 8월 26일 03:00 KST**
+- gamescom 2026 본 행사: 2026년 8월 26일 ~ 30일
+- ONL 2026: 2026년 8월 25일 20:00 CEST / 8월 26일 03:00 KST
 - 진행: Geoff Keighley
 - 장소: 독일 쾰른 Koelnmesse
 - [ONL 2026 공식 전체 방송](https://www.youtube.com/watch?v=Zzvzt3IjNik)
@@ -89,7 +89,7 @@ NetEase Games와 Naked Rain의 도시형 오픈월드 RPG `ANANTA`는 이번 ONL
 
 ## PUBG: DED.NET — PUBG 세계관의 1996년 로그라이트 PvP FPS
 
-KRAFTON은 `PUBG: DED.NET`을 처음 공개했다. PUBG STUDIOS가 개발하는 새로운 PvP FPS로, 1990년대 미국 태평양 북서부에서 영감을 받은 가상의 지역 **1996년 Cascadia**가 배경이다. 기존 PUBG: Battlegrounds의 배틀로얄을 그대로 확장하는 작품이라기보다, 캐릭터 기반 전투와 변화하는 매치 조건, 여러 판에 걸쳐 이어지는 로그라이트 진행 요소를 결합한 별도의 게임이다. KRAFTON 발표에 따르면 향후 클로즈드 베타도 진행할 예정이다.
+KRAFTON은 `PUBG: DED.NET`을 처음 공개했다. PUBG STUDIOS가 개발하는 새로운 PvP FPS로, 1990년대 미국 태평양 북서부에서 영감을 받은 가상의 지역 1996년 Cascadia가 배경이다. 기존 PUBG: Battlegrounds의 배틀로얄을 그대로 확장하는 작품이라기보다, 캐릭터 기반 전투와 변화하는 매치 조건, 여러 판에 걸쳐 이어지는 로그라이트 진행 요소를 결합한 별도의 게임이다. KRAFTON 발표에 따르면 향후 클로즈드 베타도 진행할 예정이다.
 
 - 개발: PUBG STUDIOS
 - 장르: PvP FPS / 로그라이트
@@ -151,15 +151,7 @@ Invoke Studios의 `Warlock: Dungeons & Dragons`는 8분 이상의 게임플레�
 
 ## Final Fantasy VII Revelation — Weapon 전투 공개
 
-Square Enix는 Final Fantasy VII Remake 3부작의 마지막 작품 `Final Fantasy VII Revelation`의 새로운 트레일러를 공개했다. 이번 영상의 핵심은 원작 후반부의 `Weapon`들이다. 확인된 요소에는 다음이 포함된다.
-
-- Ruby Weapon
-- Emerald Weapon
-- Ultima Weapon
-- Highwind
-- 잠수함 관련 장면
-- Vincent Valentine
-- Cid Highwind
+Square Enix는 Final Fantasy VII Remake 3부작의 마지막 작품 `Final Fantasy VII Revelation`의 새로운 트레일러를 공개했다. 이번 영상의 핵심은 원작 후반부의 `Weapon`들이다. 확인된 요소에는 Ruby Weapon, Emerald Weapon, Ultima Weapon과 Highwind, 잠수함 관련 장면, 그리고 Vincent Valentine과 Cid Highwind가 포함된다.
 
 Square Enix는 이미 2026년 6월 작품을 발표하면서 2027년 봄 출시와 PS5, Nintendo Switch 2, Xbox Series X|S, PC 동시 출시를 확정했다. ONL에서는 이 최종편의 중후반부 콘텐츠를 더 구체적으로 보여줬다. 이후 9월 3일 스테이트 오브 플레이에서 2027년 4월 8일 전 기종 동시 발매를 발표했다.
 
@@ -192,7 +184,7 @@ PC, PS5, Xbox Series X|S의 조건을 충족하는 기존 보유자는 무료 �
 
 ## The Witcher 3: Wild Hunt — Songs of the Past
 
-The Witcher 3의 새로운 유료 확장팩 `Songs of the Past`도 공개됐다. Geralt가 다시 주인공으로 등장하며 새로운 지역 `Letten`으로 향한다. 표면적으로는 평화로운 전통과 축제의 땅이지만 그 아래 숨겨진 비밀을 다루는 내용이다. 현재 공식적으로 확인된 주요 요소는 다음과 같다.
+The Witcher 3의 새로운 유료 확장팩 `Songs of the Past`도 공개됐다. Geralt가 다시 주인공으로 등장하며 새로운 지역 `Letten`으로 향한다. 표면적으로는 평화로운 전통과 축제의 땅이지만 그 아래 숨겨진 비밀을 다루는 내용이다. 개발은 CD PROJEKT RED와 Fool's Theory가 공동으로 진행하며, 현재 공식적으로 확인된 주요 요소는 다음과 같다.
 
 - 신규 지역 Letten
 - 새로운 퀘스트와 캐릭터
@@ -200,8 +192,6 @@ The Witcher 3의 새로운 유료 확장팩 `Songs of the Past`도 공개됐다.
 - 새로운 능력
 - 신규 무기 `Chain`
 - Geralt 주인공
-
-개발은 CD PROJEKT RED와 Fool's Theory가 공동으로 진행한다.
 
 - 출시: 2027
 - 유료 확장팩
@@ -402,7 +392,7 @@ Cities: Skylines 계열 개발진이 참여한 도시 건설 게임 `LEGO Skylin
 
 ONL은 gamescom 2026 전체 일정의 시작에 불과하다. 8월 26일부터 30일까지 진행되는 본 행사에서는 ONL에서 영상만 공개된 게임의 실제 시연, 개발자 인터뷰, 별도 퍼블리셔 방송이 이어진다. 따라서 ONL에서 출시일과 트레일러가 공개된 작품 중 상당수는 행사 기간에 추가 정보가 나올 가능성이 있다. 특히 The Witcher 3: Songs of the Past와 Remastered는 gamescom 현장에서 별도 프레젠테이션이 예정돼 있고, KRAFTON 역시 ONL에 등장한 신작들을 행사 기간에 계속 소개한다.
 
-이 글은 **2026년 8월 26일 오후 기준 발표 정보**를 기록한 것이다. 이후 밤사이 이어진 Xbox @ gamescom Day 1과 Future Games Show는 [게임스컴 2026 Day 1 총정리](/2026/08/27/gamescom-2026-day1-xbox-future-games-show/)에서 이어서 정리했다.
+이 글은 2026년 8월 26일 오후 기준 발표 정보를 기록한 것이다. 이후 밤사이 이어진 Xbox @ gamescom Day 1과 Future Games Show는 [게임스컴 2026 Day 1 총정리](/2026/08/27/gamescom-2026-day1-xbox-future-games-show/)에서 이어서 정리했다.
 
 ## 참고 자료
 
