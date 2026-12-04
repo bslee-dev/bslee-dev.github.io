@@ -55,7 +55,6 @@ date: 2026-12-03 15:53:00 +0900
 - [코에이테크모 — 삼국지 시리즈 발매 연혁 및 14편 컴플리트 에디션 기종](https://www.gamecity.ne.jp/license/jp/series/series.html?id=8770)
 - [한국 PlayStation Store — 14편 컴플리트 에디션 한국어 지원](https://store.playstation.com/ko-kr/product/JP0106-PPSA36167_00-SAN14WPKCE000000)
 - [파미통 — 도쿄게임쇼 40주년 무대에서 나온 시부사와 코우의 15편 발언](https://www.famitsu.com/article/202609/88642)
-
 - [전격 온라인 — 190년 상급 ‘반동탁 연합’ 원술 플레이. 조조의 멸망과 등용, 낙양에서의 옥새 탐색](https://dengekionline.com/articles/22777/)
 - [코에이테크모 — 본편 전투 소개. 유비·관우·장비로 보는 완의 병참 단절](https://www.gamecity.ne.jp/sangokushi14/system-battle.html)
 - [4Gamer — 에치고야 가즈히로 프로듀서가 설명한 지도 색칠과 북벌 경로](https://www.4gamer.net/games/472/G047208/20190914061/)
