@@ -194,7 +194,6 @@ Origin은 모바일뿐 아니라 PC에서도 플레이할 수 있고, 세계 항
 
 - [연합뉴스 — 2022년 한국 서비스 개시](https://www.yna.co.kr/view/AKR20220823089700017)
 - [연합뉴스 — 2023년 글로벌 서비스 개시](https://www.yna.co.kr/view/AKR20230307113900017)
-
 - [코에이테크모 — 대항해시대 30주년 공식 연표](https://www.gamecity.ne.jp/daikoukaijidai30th/history.html)
 - [4Gamer — 『대항해시대V』 프로듀서 인터뷰](https://www.4gamer.net/games/242/G024279/20131220043/)
 - [4Gamer — 『대항해시대V』 2014년 3월 26일 정식 서비스 재개](https://www.4gamer.net/games/242/G024279/20140326083/)

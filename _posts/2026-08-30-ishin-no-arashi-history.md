@@ -83,7 +83,6 @@ Steam의 공식 설명에서는 플레이어가 사카모토 료마, 가쓰 가�
 - [게임보존협회 — 1988년 PC-9801VM판 실물과 디스켓 구성](https://www.gamepres.org/catalog/?id=8811000696009)
 - [PC-8801 게임 라이브러리 — 1989년 4월 발매 목록](https://www.gamepres.org/pc88/library/1989/1989_4.htm)
 - [일본 미디어예술 데이터베이스 — 유신의 폭풍 소장 기록](https://mediaarts-db.artmuseums.go.jp/id/M861768?lang=en)
-
 - [KOEI TECMO — 『維新の嵐』 (Kou Shibusawa Archives)](https://store.steampowered.com/app/521720/ISHIN_NO_ARASHI/)
 
 이 글에서 매뉴얼을 근거로 든 부분은 위 복각판에 함께 들어 있는 매뉴얼을 본 것이다. 별도로 공개된 주소가 없어 링크로는 걸지 못했다. 반대로 확인하지 못한 것도 적어둔다. 1988년 당시 개발진이 왜 전쟁 대신 설득을 골랐는지 직접 설명한 인터뷰는 찾지 못했다. 확인한 PC 두 판의 발매 시기는 위에 구분해 적었다.
